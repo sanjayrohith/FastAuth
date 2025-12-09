@@ -1,0 +1,25 @@
+# ✅ Virtual Environment
+venv/
+
+# ✅ Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# ✅ Environment variables
+.env
+
+# ✅ SQLite database
+*.db
+*.sqlite3
+
+# ✅ Logs
+*.log
+
+# ✅ OS junk
+.DS_Store
+Thumbs.db
+
+# ✅ IDE junk
+.vscode/
+.idea/
