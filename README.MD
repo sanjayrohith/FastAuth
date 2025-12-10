@@ -1,5 +1,5 @@
 # 🔐 Full-Stack Authentication System (React + FastAPI + JWT)
-
+![App Preview](public/screenshot.jpeg)
 ## 📌 Project Overview
 
 This project is a **working full-stack authentication system** built with:
