@@ -2,43 +2,49 @@
 
 ## 📌 Project Overview
 
-This project is a **full-stack authentication system** where I will build:
+This project is a **working full-stack authentication system** built with:
 
-- ✅ User **Signup & Login**
-- ✅ **JWT-based Authentication**
-- ✅ Secure **Backend API using FastAPI**
-- ✅ **Frontend UI using React**
-- ✅ **Database integration for user storage**
+- ✅ **React frontend**
+- ✅ **FastAPI backend**
+- ✅ **JWT-based authentication**
+- ✅ **Secure password hashing using Argon2**
+- ✅ **SQLite database**
 
-The main goal of this project is to **practically learn how frontend, backend, and database connect together in a real-world application**.
+The main goal of this project is to **practically understand and implement how frontend, backend, authentication, and database connect together in a real-world application**.
 
----
-
-## 🎯 What I Am Going To Build
-
-I will implement the following features step-by-step:
-
-- 🔹 User Registration (Signup)
-- 🔹 User Login with Email & Password
-- 🔹 Password Hashing for Security
-- 🔹 JWT Token Generation & Verification
-- 🔹 Protected Routes using JWT
-- 🔹 React Frontend connected to FastAPI Backend
-- 🔹 Database to store users securely
+This is not just a UI demo — this is a **real authentication system with real security practices**.
 
 ---
 
-## 🚀 What I Will Learn From This Project
+## ✅ What Is Already Implemented
 
-By completing this project, I will learn:
+- ✅ User **Registration (Signup)**
+- ✅ User **Login**
+- ✅ **JWT Token Generation**
+- ✅ **Secure Password Hashing using Argon2**
+- ✅ **React UI connected to FastAPI**
+- ✅ **CORS properly configured**
+- ✅ **SQLite database integration**
+- ✅ **Hashed passwords stored in DB (not plain text)**
+- ✅ **JWT token stored in browser (localStorage)**
+- ✅ **Swagger API testing (`/docs`)**
 
-- ✅ How authentication systems work in real applications
-- ✅ How to connect **React frontend → FastAPI backend → Database**
-- ✅ How **JWT authentication** works in practice
-- ✅ How to handle **CORS, APIs, and HTTP requests**
-- ✅ How to structure a **real backend project**
-- ✅ How to use **SQLAlchemy with databases**
-- ✅ How full-stack applications work end-to-end
+---
+
+## 🚀 What I Have Learned From This Project
+
+By building this project, I learned:
+
+- ✅ How a **real authentication system works**
+- ✅ How to connect:React → FastAPI → Database
+- ✅ How **JWT authentication** works end-to-end
+- ✅ How **password hashing** works using **Argon2**
+- ✅ Why **plain-text passwords are dangerous**
+- ✅ How **CORS actually works**
+- ✅ How to structure a **proper FastAPI backend**
+- ✅ How to debug **real production-level errors**
+- ✅ How to manage **virtual environments properly**
+- ✅ How frontend communicates with backend using `fetch()`
 
 ---
 
@@ -46,12 +52,14 @@ By completing this project, I will learn:
 
 ### Frontend:
 - React.js
-- Fetch / Axios for API calls
+- Fetch API
+- Lucide Icons
 
 ### Backend:
 - FastAPI
 - SQLAlchemy
-- JWT Authentication
+- JWT (python-jose)
+- Argon2 password hashing
 - Uvicorn
 
 ### Database:
@@ -63,24 +71,26 @@ By completing this project, I will learn:
 ## 📂 Project Structure (Backend)
 
 fastapi/
-├── main.py
-├── database.py
-├── models.py
+├── main.py # FastAPI app + JWT auth
+├── database.py # Database connection
+├── models.py # User model
 ├── requirements.txt
 ├── .gitignore
 └── venv/
 
 ---
 
-## 🔒 Authentication Flow (Planned)
+## 🔒 Authentication Flow (Current Working Flow)
 
-1. User signs up from React UI
-2. Data is sent to FastAPI backend
-3. Password is hashed and stored in database
-4. User logs in with credentials
-5. Backend generates a **JWT token**
-6. Token is sent back to frontend
-7. Frontend uses JWT for protected routes
+1. User signs up from **Swagger or React UI**
+2. Data is sent to **FastAPI backend**
+3. Password is **hashed using Argon2**
+4. Hashed password is stored in **SQLite database**
+5. User logs in using email & password
+6. Backend **verifies hashed password**
+7. Backend generates a **JWT token**
+8. JWT token is sent to frontend
+9. Frontend stores JWT in **localStorage**
 
 ---
 
@@ -89,30 +99,40 @@ fastapi/
 ✅ Virtual Environment Setup  
 ✅ FastAPI Backend Setup  
 ✅ Database Connected  
-✅ API Routes Tested  
-⏳ JWT Authentication (In Progress)  
-⏳ React Frontend (In Progress)  
+✅ Secure Password Hashing (Argon2)  
+✅ JWT Authentication Working  
+✅ React Login UI Connected  
+✅ Token Storage in Browser  
+⏳ Protected Routes (Coming Next)  
+⏳ React Dashboard (Coming Next)  
 
 ---
 
 ## 📈 Future Improvements
 
-- ✅ Role-based Authentication (Admin/User)
-- ✅ Refresh Tokens
-- ✅ Password Reset System
-- ✅ Email Verification
-- ✅ Deployment to Cloud
+- 🔹 Protected `/me` API route using JWT
+- 🔹 React Dashboard Page
+- 🔹 Logout System
+- 🔹 Refresh Tokens
+- 🔹 Role-based Authentication (Admin/User)
+- 🔹 Password Reset System
+- 🔹 Email Verification
+- 🔹 PostgreSQL Migration
+- 🔹 Cloud Deployment (Render / Railway)
 
 ---
 
 ## 👨‍💻 Author
 
 **Sanjay Rohith**  
-Computer Science Student | Backend & Full Stack Developer  
-Learning by building real-world projects 🚀
+Computer Science Student | Full Stack & Backend Developer  
+Learning by building real-world systems 🚀
 
 ---
 
-## ⭐ Note
+## ⭐ Security Note
 
-This project is built as a **learning-focused full-stack authentication system** and will continuously be improved with better security and features.
+- ✅ Passwords are **never stored in plain text**
+- ✅ **Argon2 hashing** is used for password security
+- ✅ Authentication is handled using **JWT tokens**
+- ✅ This project follows **real-world security practices**
